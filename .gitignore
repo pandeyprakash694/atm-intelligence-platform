@@ -1,0 +1,55 @@
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+env/
+venv/
+ENV/
+
+# ── Jupyter ────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ── Data (NEVER commit real bank data) ─────────────────────────────────────
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.xlsx
+data/processed/*.csv
+data/processed/*.parquet
+*.db
+*.sqlite
+
+# ── ML Artifacts ───────────────────────────────────────────────────────────
+mlruns/
+models_store/*.pkl
+models_store/*.joblib
+models_store/*.json
+models_store/*.pt
+
+# ── Environment ────────────────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+!.env.example
+
+# ── Logs ───────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── IDE ────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── OS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Distribution ───────────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
